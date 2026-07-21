@@ -1,0 +1,24 @@
+from fastapi import APIRouter
+from agents.application_prep_agent import router as application_prep_router
+from agents.eligibility_routing_agent import router as eligibility_routing_router
+from agents.product_esis_agent import router as product_esis_router
+from agents.affordability_financial_agent import router as affordability_financial_router
+from agents.credit_risk_agent import router as credit_risk_router
+from agents.property_valuation_agent import router as property_valuation_router
+from agents.document_intelligence_agent import router as document_intelligence_router
+from agents.compliance_policy_agent import router as compliance_policy_router
+from agents.decision_validation_agent import router as decision_validation_router
+from agents.recommendation_explainability_agent import router as recommendation_explainability_router
+
+
+api_router = APIRouter()
+api_router.include_router(application_prep_router)
+api_router.include_router(eligibility_routing_router)
+api_router.include_router(product_esis_router)
+api_router.include_router(affordability_financial_router)
+api_router.include_router(credit_risk_router)
+api_router.include_router(property_valuation_router)
+api_router.include_router(document_intelligence_router)
+api_router.include_router(compliance_policy_router)
+api_router.include_router(decision_validation_router)
+api_router.include_router(recommendation_explainability_router)
